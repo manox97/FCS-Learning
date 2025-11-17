@@ -166,7 +166,7 @@ const Navbar = () => {
                 _hover={{ color: "#003e9c", textDecoration: "underline" }}
                 href="/Teachme"
               >
-                {user.role!=='teacher' && user.role!=='admin' && 'Teach On SRM'}            
+                {user.role!=='teacher' && user.role!=='admin' && 'Teach On FCS'}            
               </Link>
             </Box>
             <Box>
